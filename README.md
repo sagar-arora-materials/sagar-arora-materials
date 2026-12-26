@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sagar Arora
 
-<!--
-**sagar-arora-materials/sagar-arora-materials** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Materials R&D engineer from Chennai, India.
+M.Tech in Materials Science (University of Mysore) and B.Sc. (Hons.) in Polymer Science (University of Delhi).
 
-Here are some ideas to get you started:
+From Jan 2023 to Jul 2026 I worked in materials R&D at Renault Nissan Technology & Business Centre India (RNTBCI),
+on solid-state polymer electrolytes: coin-cell testing (EIS, CV, LSV), interpreting FTIR / TGA / DSC / SEM data,
+and planning experiments with Design of Experiments in JMP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+- **Data & statistics:** Python (pandas, scikit-learn), JMP, OriginPro, Design of Experiments, hypothesis testing
+- **Materials:** polymers, polymer electrolytes, thin films, characterization data analysis
+- **Learning now:** statistical process control, SQL, life-cycle assessment
+
+## Projects
+Self-directed studies on public datasets. Links will be added as each one is finished.
